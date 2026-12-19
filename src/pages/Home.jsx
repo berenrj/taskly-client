@@ -50,7 +50,7 @@ export default function Home() {
         </Link>
       </Stack>
       <Box flex='1' overflow='hidden' alignSelf='center' mx='auto'>
-        <Image src={productiveSvg} maxWidth='400px' alt='Productive Illustration' mx='auto' />
+        <Image src={productiveSvg} maxWidth='400px' alt='Productive Illustration' mx='auto' overflow='hidden' />
       </Box>
     </Flex>
   )
