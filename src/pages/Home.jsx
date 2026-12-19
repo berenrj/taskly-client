@@ -16,7 +16,7 @@ export default function Home() {
     <Flex
       direction={{base: 'column', md: 'row'}}
       gap={6}
-      p={14}
+      p={{ base: 10, sm: 12, md: 14 }}
       maxW='4xl'
       mx='auto'
     >
@@ -49,8 +49,8 @@ export default function Home() {
           Let's get started...
         </Link>
       </Stack>
-      <Box flex='1' overflow='hidden' alignSelf='center' mx='auto'>
-        <Image src={productiveSvg} maxWidth='400px' alt='Productive Illustration' mx='auto' overflow='hidden' />
+      <Box flex='1' overflow='hidden' alignSelf='center'>
+        <Image src={productiveSvg} width={{ base: "80%", md: "100%" }} maxWidth='400px' height='auto' alt='Productive Illustration' mx='auto' overflow='hidden' />
       </Box>
     </Flex>
   )
