@@ -1,5 +1,5 @@
 import { Form, useForm } from 'react-hook-form';
-import { Link } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 import {
   FormControl,
   Input,
@@ -25,6 +25,8 @@ export default function SignUp() {
 
   const { updateUser } = useUser();
 
+  const navigate = useNavigate();
+
   const doSubmit = async values => {
     try {
       // Corresponding auth/signup route in Express
@@ -39,7 +41,7 @@ export default function SignUp() {
       if (res.status === 200) {
         toast.success('Sign Up Successful. You are now logged in.');
         updateUser(data);
-        useNavigate('/profile');
+        navigate('/profile');
       } else {
         toast.error(data.message);
       }
