@@ -163,6 +163,8 @@ export default function Profile () {
                             placeholder='Username'
                             {...register('username', { required: 'Username is required' })}
                             bg='gray.50'
+                            minLength={3}
+                            maxLength={30}
                         />
                         <FormErrorMessage>
                             {errors.username && errors.username.message}
@@ -175,6 +177,7 @@ export default function Profile () {
                             placeholder='Email'
                             {...register('email', { required: 'Email is required' })}
                             bg='gray.50'
+                            maxLength={254}
                         />
                         <FormErrorMessage>
                             {errors.email && errors.email.message}
@@ -187,6 +190,8 @@ export default function Profile () {
                             placeholder='New Password'
                             {...register('password', { required: 'Password is required' })}
                             bg='gray.50'
+                            minLength={6}
+                            maxLength={128}
                         />
                         <FormErrorMessage>
                             {errors.password && errors.password.message}

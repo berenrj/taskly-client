@@ -85,6 +85,8 @@ export default function TaskForm({ type, task }) {
                         placeholder='Task Name'
                         {...register('name', { required: 'Task Name is required' })}
                         bg='gray.50'
+                        minLength={3}
+                        maxLength={100}
                     />
                     <FormErrorMessage>
                         {errors.name && errors.name.message}
@@ -98,6 +100,7 @@ export default function TaskForm({ type, task }) {
                         rows={4}
                         {...register('description', { required: 'Description is required' })}
                         bg='gray.50'
+                        maxLength={2000}
                     />
                     <FormErrorMessage>
                         {errors.description && errors.description.message}

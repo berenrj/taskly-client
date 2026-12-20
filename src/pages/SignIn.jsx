@@ -71,6 +71,7 @@ export default function SignIn() {
               placeholder='Email'
               {...register('email', { required: 'Email is required' })}
               bg='gray.50'
+              maxLength={254}
             />
             <FormErrorMessage>
               {errors.email && errors.email.message}
@@ -83,6 +84,8 @@ export default function SignIn() {
               placeholder='Password'
               {...register('password', { required: 'Password is required' })}
               bg='gray.50'
+              minLength={6}
+              maxLength={128}
             />
             <FormErrorMessage>
               {errors.password && errors.password.message}

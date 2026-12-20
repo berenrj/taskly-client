@@ -25,7 +25,7 @@ export function AvatarUploader({ imageUrl, onFieldChange, setFiles }) {
 
     return (
         <Center {...getRootProps()}>
-            <Input {...getInputProps} id='avatar' cursor='pointer' placeholder='Drop an image here to upload a new avatar...' borderWidth='2px' borderColor='blue.300' borderStyle='dashed' h='24'
+            <Input {...getInputProps} id='avatar' cursor='pointer' placeholder='Drop image here to upload a new avatar...' borderWidth='2px' borderColor='blue.300' borderStyle='dashed' h='24'
             _hover={{ borderColor: 'blue.500' }}
             />
             <Tooltip label='Change your avatar'>
